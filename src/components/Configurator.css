@@ -1,0 +1,157 @@
+.configurator-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  
+  .config-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+  
+  .config-header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 0.05em;
+  }
+  
+  .config-header p { color: #94a3b8; }
+  
+  .config-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2.5rem;
+  }
+  
+  @media (max-width: 900px) {
+    .config-container { grid-template-columns: 1fr; }
+  }
+  
+  .preview-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .car-stage {
+    position: relative;
+    height: 380px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 3px solid #1c64d9;
+    transition: border-color 0.4s ease;
+  }
+  
+  .car-preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .paint-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    mix-blend-mode: overlay;
+    transition: background-color 0.4s ease;
+  }
+  
+  .summary-box {
+    background: rgba(18, 20, 28, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .summary-label {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    letter-spacing: 0.1em;
+  }
+  
+  .total-price {
+    font-size: 2.5rem;
+    color: #1c64d9;
+    margin: 0.25rem 0 1rem 0;
+  }
+  
+  .order-btn {
+    background: #1c64d9;
+    color: #fff;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  
+  /* Right Options Panel */
+  .options-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .option-group h3 {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+  
+  .selected-text {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    margin-bottom: 0.75rem;
+  }
+  
+  .paint-swatches {
+    display: flex;
+    gap: 0.75rem;
+  }
+  
+  .swatch-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  
+  .swatch-btn.active {
+    transform: scale(1.15);
+    border-color: #1c64d9;
+    box-shadow: 0 0 10px #1c64d9;
+  }
+  
+  .radio-list, .checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .radio-card, .checkbox-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    font-size: 0.88rem;
+    transition: all 0.2s ease;
+  }
+  
+  .radio-card.active, .checkbox-card.active {
+    border-color: #1c64d9;
+    background: rgba(28, 100, 217, 0.12);
+  }
+  
+  .price-tag {
+    color: #94a3b8;
+    font-weight: 600;
+  }

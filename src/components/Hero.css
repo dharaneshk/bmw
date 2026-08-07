@@ -1,0 +1,84 @@
+.bmw-hero {
+  /* Set the height of the hero section to take up the full viewport height */
+  width: 100%;
+  height: 100vh; 
+  
+  /* Point to the image you saved in the public folder */
+  background-image: url('/bmw-background.png'); 
+  
+  /* Ensure the background image covers the entire area without stretching */
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  /* Add a dark overlay so the text is easier to read */
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.4); 
+
+  /* Center the content vertically and horizontally */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  color: white; /* Ensure text color contrasts with the background */
+  font-family: Arial, sans-serif; /* Example font family */
+}
+
+.hero-content {
+  max-width: 800px; /* Limit content width */
+  padding: 20px;
+}
+
+.hero-content h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #1c69d4; /* BMW Blue */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #134e9e;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background-color: white;
+  color: black;
+}

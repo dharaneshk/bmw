@@ -1,0 +1,37 @@
+.bmw-footer {
+    background-color: #080808;
+    padding: 60px 50px 30px;
+    border-top: 1px solid #222;
+    color: #888;
+  }
+  
+  .footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .footer-top h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-top p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+  
+  .footer-top p:hover {
+    color: #ffffff;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid #1a1a1a;
+    padding-top: 20px;
+  }

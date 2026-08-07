@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #060709;
+  color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+}
+
+.bmw-app-wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+}
+
+/* Header */
+.bmw-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.brand-subtitle {
+  color: #2b7fff;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  font-weight: 700;
+}
+
+.brand-title {
+  font-size: 2.75rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  margin: 0.3rem 0;
+}
+
+.category-counter {
+  color: #7a8290;
+  font-size: 0.9rem;
+}
+
+/* Fuel Tabs Navigation */
+.fuel-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fuel-btn {
+  background: transparent;
+  border: none;
+  color: #7a8290;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.85rem 1.75rem;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.fuel-btn.active, .fuel-btn:hover {
+  color: #ffffff;
+  border-bottom-color: #2b7fff;
+}
+
+/* Vertical Cars Stack */
+.cars-vertical-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* Split Card (Image on Left / Text on Right) */
+.car-split-card {
+  display: grid;
+  grid-template-columns: 460px 1fr;
+  gap: 2.5rem;
+  background: rgba(18, 20, 28, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 2rem;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .car-split-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Image Box */
+.card-left-image {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.car-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18, 20, 28, 0.8) 0%, transparent 50%);
+}
+
+.fuel-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* Right Content Box */
+.card-right-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.car-tagline {
+  color: #2b7fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.car-title {
+  font-size: 1.85rem;
+  font-weight: 600;
+  margin: 0.2rem 0 1rem 0;
+}
+
+.box-heading {
+  display: block;
+  font-size: 0.65rem;
+  color: #6c757d;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* Paragraph */
+.para-box {
+  margin-bottom: 1.25rem;
+}
+
+.car-description {
+  color: #bdc6d4;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Specs */
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.spec-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+}
+
+.spec-key {
+  display: block;
+  font-size: 0.6rem;
+  color: #6c757d;
+  letter-spacing: 0.1em;
+}
+
+.spec-val {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Variants */
+.variants-box {
+  margin-bottom: 1.5rem;
+}
+
+.variants-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.variant-pill {
+  background: rgba(43, 127, 255, 0.12);
+  border: 1px solid rgba(43, 127, 255, 0.3);
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 0.78rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pill-dot {
+  width: 5px;
+  height: 5px;
+  background-color: #2b7fff;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #2b7fff;
+}
+
+/* Button */
+.build-btn {
+  background: linear-gradient(135deg, #2b7fff, #1351b8);
+  color: #ffffff;
+  border: none;
+  padding: 0.85rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(43, 127, 255, 0.25);
+}
+
+.build-btn:hover {
+  box-shadow: 0 0 25px rgba(43, 127, 255, 0.5);
+  transform: translateY(-2px);
+}

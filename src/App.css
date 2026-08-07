@@ -1,0 +1,53 @@
+/* Import Google Font closest to BMW TypeNext Web Font */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* BMW India Official Typography Fallback Stack */
+  --bmw-font-primary: "BMWTypeNext", "Helvetica Neue", Helvetica, Arial, "Plus Jakarta Sans", sans-serif;
+}
+
+/* Global Font Application */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--bmw-font-primary) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #080a0f;
+  color: #ffffff;
+  font-family: var(--bmw-font-primary) !important;
+}
+
+/* BMW India Style Clean Light Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--bmw-font-primary) !important;
+  font-weight: 300; /* BMW Website Header Thin/Light Style */
+  letter-spacing: -0.02em;
+}
+
+/* Hero Section Main Titles ("THE ALL NEW...") */
+.hero-title, .electric-hero h1 {
+  font-weight: 300 !important;
+  font-size: 3.2rem;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+/* BMW Section Subtitles ("Find your BMW.") */
+.section-title {
+  font-weight: 300 !important;
+  font-size: 2.2rem;
+  color: #262626;
+  text-align: center;
+}
+
+/* Button Typography */
+button, .action-btn, .ev-cta-btn {
+  font-family: var(--bmw-font-primary) !important;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
